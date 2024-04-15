@@ -1,6 +1,6 @@
 https://git-scm.com/book/en/v2
 
-Use GitHubflow branching strategy. 1 main branch and many small feature branches.
+Use GitHubflow branching strategy. 1 main branch and many small, frequent feature branches.
 
 `git branch branch-name`
 
