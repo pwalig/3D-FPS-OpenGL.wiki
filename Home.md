@@ -5,3 +5,4 @@ Welcome to the 3D-FPS-OpenGL wiki!
 - [[input_system]]
 - [[renderer]]
 - [[physics]]
+- [[game]]
