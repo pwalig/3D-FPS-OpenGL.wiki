@@ -5,7 +5,7 @@ Handles physics simulation.
 
 # Contents
 * variables
-  * [[physics::gravity]]
+  * `physics::gravity` - `glm::vec3(0,-9.81,0)`
 * functions
   * [[physics::get_force()]] (deprecated)
   * [[physics::get_torque()]] (deprecated)
