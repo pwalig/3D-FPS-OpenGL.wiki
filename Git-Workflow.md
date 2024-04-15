@@ -1,3 +1,5 @@
+https://git-scm.com/book/en/v2
+
 Use GitHubflow branching strategy.
 
 `git branch branch-name`
