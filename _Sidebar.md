@@ -1,8 +1,11 @@
 [[Home]]
 
-* modules
-  * [[engine]]
-  * [[input_system]]
-  * [[renderer]]
-  * [[physics]]
-  * [[game]]
+# Code Structure
+* [[engine]]
+* [[input_system]]
+* [[renderer]]
+* [[physics]]
+  * [[physics::rigidbody]]
+* [[game]]
+  * [[game::player_script]]
+  * [[game::fly_cam]]
