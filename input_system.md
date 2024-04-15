@@ -1,0 +1,17 @@
+# Description
+namespace `input_system`
+
+Handles input. Calls functions/ methods that subscribed to chosen input action (key presses / releases). Also keeps track of held buttons.
+
+# Contents
+* variables
+  * [[input_system::key_held]]
+* functions
+  * [[input_system::subscribe()]]
+* classes
+  * [[input_system::axis]]
+  * [[input_system::double_axis]]
+  * [[input_system::triple_axis]]
+
+# Usage
+Subscribe to key press using: [[input_system::subscribe()]], or use one of the axis classes.
