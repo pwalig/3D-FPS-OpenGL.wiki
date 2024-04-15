@@ -2,6 +2,8 @@
 
 [[Git Workflow]]
 
+[[Coding Rules]]
+
 [[Useful resources]]
 
 # Code Structure
