@@ -1,5 +1,7 @@
 [[Home]]
 
+[[Git Workflow]]
+
 [[Useful resources]]
 
 # Code Structure
