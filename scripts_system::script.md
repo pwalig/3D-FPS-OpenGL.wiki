@@ -11,7 +11,7 @@ namespace scripts_system {
 	};
 }
 ```
-Class is meant to be abstract. Should be overridden. Place your custom classes that inherit from `engine::script` in namespace `game`
+Class is meant to be abstract. Should be overridden. Place your custom classes that inherit from `scripts_system::script` in namespace `game`
 
 * methods
   * `scripts_system::script::init()` - called during opengl init, use for memory allocation.
