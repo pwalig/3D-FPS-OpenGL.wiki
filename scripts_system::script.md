@@ -24,6 +24,7 @@ All methods are called by `scripts_system::call_events()`, after object has been
 # Usage Example
 my_script.h
 ```c++
+#pragma once
 #include "scripts_system.h"
 
 namespace game {
