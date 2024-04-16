@@ -5,6 +5,7 @@ To get axis value call axis::state()
 ## Example
 ```c++
 #include"axis.h"
+#include"time_system.h"
 
 namespace game {
 	class my_script {
