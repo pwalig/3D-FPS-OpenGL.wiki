@@ -1,5 +1,16 @@
 Full signature: `class` `scripts_system::script`
-
+```c++
+namespace scripts_system {
+	class script {
+	public:
+		bool active = true;
+		virtual void init() {};
+		virtual void start() {};
+		virtual void update() {};
+		virtual void free() {};
+	};
+}
+```
 Class is meant to be abstract. Should be overridden. Place your custom classes that inherit from `engine::script` in namespace `game`
 
 * methods
