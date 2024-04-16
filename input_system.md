@@ -14,4 +14,4 @@ Handles input. Calls functions/ methods that subscribed to chosen input action (
   * [[input_system::triple_axis]]
 
 # Usage
-Subscribe to key press using: [[input_system::subscribe()]], or use one of the axis classes.
+Subscribe to key press / release using: [[input_system::subscribe()]], or use one of the axis classes.
