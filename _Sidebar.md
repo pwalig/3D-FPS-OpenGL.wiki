@@ -8,6 +8,9 @@
 
 [[Useful resources]]
 
+# Game Structure
+* [[ideas]]
+
 # Code Structure
 * [[engine]]
   * [[engine::event_subscription_list]]
