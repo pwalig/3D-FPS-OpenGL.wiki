@@ -1,6 +1,8 @@
 * fast paced
 * multiple guns to choose from
-* environment usage
+* gun upgrades / modifiers (buff + debuff)
+* environment usage (exploding barrels, falling elemnts)
 * magic powers
-* healing for defeating enemies
+* brief levitation
+* healing for defeating enemies in close distance
 * alternative more effective, but risky options to defeat enemies
