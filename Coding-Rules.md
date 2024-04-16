@@ -1,4 +1,4 @@
-Everything is `snake_case`.
+Everything in `snake_case`.
 
 Private class members prefixed with '_'. Eg. `_private_variable`
 
