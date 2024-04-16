@@ -2,6 +2,8 @@
 
 [[Git Workflow]]
 
+[[Issues]]
+
 [[Coding Rules]]
 
 [[Useful resources]]
