@@ -9,3 +9,5 @@ https://www.game-developers.org/how-to-make-a-game-engine-the-beginners-guide-to
 https://www.opengl-tutorial.org/intermediate-tutorials/tutorial-17-quaternions/#quaternions
 
 https://blender.stackexchange.com/questions/110780/script-to-output-vertex-coordinates-and-triangles
+
+https://stackoverflow.com/questions/29977351/expanding-vector-while-iterating-through-it
