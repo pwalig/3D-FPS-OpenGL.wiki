@@ -3,7 +3,7 @@ Construct axis object in game::your_script scope.
 To get axis value call axis::state()
 
 ## Example
-following example shows how to use input_system::axis in a [script](https://github.com/pwalig/3D-FPS-OpenGL/wiki/scripts_system).
+following example shows how to use input_system::axis in a [script](https://github.com/pwalig/3D-FPS-OpenGL/wiki/scripts_system::script).
 ```c++
 #include"axis.h"
 #include"time_system.h"
