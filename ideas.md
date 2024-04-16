@@ -6,3 +6,4 @@
 * brief levitation
 * healing for defeating enemies in close distance
 * alternative more effective, but risky options to defeat enemies
+* control inspired
