@@ -16,6 +16,8 @@ namespace game {
 		// ...
 	public:
 		virtual void update();
+		
+		// ...
 	};
 }
 
