@@ -1,6 +1,7 @@
 # Usage
 Meant for tracking values controlled by 2 keys. Eg. forward/backward movement.
-Construct axis object in game::your_script scope. To get axis value call axis::state().
+
+To Use construct axis object in game::your_script scope. To get axis value call axis::state().
 
 ## Example
 following example shows how to use input_system::axis in a [script](https://github.com/pwalig/3D-FPS-OpenGL/wiki/scripts_system::script).
