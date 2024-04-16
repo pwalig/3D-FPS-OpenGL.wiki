@@ -10,6 +10,7 @@
 
 # Game Structure
 * [[ideas]]
+* [[lore]]
 
 # Code Structure
 * [[engine]]
