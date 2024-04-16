@@ -47,4 +47,6 @@ void game::my_script::update() {
 void game::my_script::free() {
 	// this code will execute once on program free
 }
+
+// other members definitions
 ```
