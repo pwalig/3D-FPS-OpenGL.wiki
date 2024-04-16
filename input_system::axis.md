@@ -11,7 +11,7 @@ following example shows how to use input_system::axis in a [script](https://gith
 namespace game {
 	class my_script {
 	private:
-		input_system::axis a = input_system::axis(GLFW_KEY_UP, GLFW_KEY_DOWN);
+		input_system::axis a = input_system::axis(GLFW_KEY_UP, GLFW_KEY_DOWN); // constuct axis object
 		float x = 0.0f;
 		
 		// ...
@@ -25,7 +25,7 @@ namespace game {
 // ...
 
 void game::my_script::update(){
-	x += a.state() * (float)time::delta_time;
+	x += a.state() * (float)time::delta_time; // get axis value using axis::state()
 
 	// ...
 }
