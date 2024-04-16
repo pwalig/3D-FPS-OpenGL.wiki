@@ -11,7 +11,7 @@ Class is meant to be abstract. Should be overridden. Place your custom classes t
 All methods are called by `scripts_system::call_events()`, after object has been registered with: `scripts_system::subscribe(&object)`. Methods can be registered individually with: `scripts_system::subscribe(std::bind(&game::your_script::method, &object)`.
 
 # Usage Example
-```c++
+```c++ my_script.h
 namespace game {
 	class my_script : public scripts_system::script {
 	public:
