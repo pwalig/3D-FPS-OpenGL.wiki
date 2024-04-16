@@ -23,6 +23,8 @@ engine::event_subscribtion_list module::events;
 
 usage code:
 ```c++
+#include "module.h"
+
 // subscribing
 void func() { /* code */ }
 module::events.subscribe(func); // subscribing function
