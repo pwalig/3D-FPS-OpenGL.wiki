@@ -17,7 +17,7 @@ namespace module {
 module.cpp
 ```c++
 #include"module.h"
-engine::event_subscribtion_list events;
+engine::event_subscribtion_list module::events;
 // other definitions
 ```
 
