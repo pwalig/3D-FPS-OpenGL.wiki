@@ -11,7 +11,7 @@
 # Game Structure
 * [[ideas]]
 * [[lore]]
-* [[tutorial]]
+* [[tutorial]] (how to play)
 * guns
   * pistol
   * ...
