@@ -11,6 +11,12 @@
 # Game Structure
 * [[ideas]]
 * [[lore]]
+* [[tutorial]]
+* guns
+  * pistol
+  * ...
+* enemies
+  * ...
 
 # Code Structure
 * [[engine]]
