@@ -14,6 +14,7 @@ All methods are called by `scripts_system::call_events()`, after object has been
 my_script.h
 ```c++
 #include "scripts_system.h"
+
 namespace game {
 	class my_script : public scripts_system::script {
 	public:
@@ -32,6 +33,7 @@ namespace game {
 my_script.cpp
 ```c++
 #include "my_script.h"
+
 void game::my_script::init() {
 	// this code will execute once on program init
 }
