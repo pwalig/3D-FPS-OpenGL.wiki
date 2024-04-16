@@ -20,10 +20,10 @@ Class is meant to be abstract. Should be overridden. Place your custom classes t
   * `scripts_system::script::free()` - called on opengl free, use for freeing memory allocated on `game::script::init()`
 
 All methods are called by `scripts_system::call_events()`, after object has been registered with: `scripts_system::subscribe(&object)`. Methods can be registered individually with: `scripts_system::subscribe(std::bind(&game::your_script::method, &object), SCRIPTS_TYPE)`, where `SCRIPTS_TYPE` can be one of the following:
-* SCRIPTS_INIT
-* SCRIPTS_START
-* SCRIPTS_UPDATE
-* SCRIPTS_FREE
+* `SCRIPTS_INIT`
+* `SCRIPTS_START`
+* `SCRIPTS_UPDATE`
+* `SCRIPTS_FREE`
 
 # Usage Example
 my_script.h
