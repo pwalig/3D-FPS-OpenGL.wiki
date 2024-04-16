@@ -9,8 +9,6 @@
 # Code Structure
 * [[engine]]
   * [[engine::event_subscription_list]]
-    * [[engine::event_subscription_list::subscribe()]]
-    * [[engine::event_subscription_list::call_events()]]
 * [[scripts_system]]
   * [[scripts_system::script]]
 * [[time]]
