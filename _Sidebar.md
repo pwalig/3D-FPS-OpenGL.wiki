@@ -9,9 +9,9 @@
 [[Useful resources]]
 
 # Game Structure
-* [[game‐ideas]]
-* [[game-lore]]
-* [[game-tutorial]] (how to play)
+* [[ideas]]
+* [[lore]]
+* [[tutorial]] (how to play)
 * guns
   * pistol
   * ...
