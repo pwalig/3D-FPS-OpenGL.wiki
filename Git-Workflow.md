@@ -1,3 +1,18 @@
+# Basic commands
+git fetch
+
+git pull
+
+git add .
+
+git commit -m "Commit message"
+
+git push
+
+git status
+
+# Branching and Merging
+
 https://git-scm.com/book/en/v2
 
 Use GitHubflow branching strategy. 1 main branch and many small, frequent feature branches.
