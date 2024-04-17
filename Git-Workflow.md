@@ -16,4 +16,9 @@ https://www.gitkraken.com/learn/git/best-practices/git-branch-strategy
 
 `git merge branch-name`
 
+# Merge Conflicts:
+https://stackoverflow.com/questions/161813/how-do-i-resolve-merge-conflicts-in-a-git-repository
+
+https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/addressing-merge-conflicts/resolving-a-merge-conflict-using-the-command-line
+
 `git branch -d branch-name` deletes branch
