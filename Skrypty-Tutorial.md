@@ -2,14 +2,14 @@
 Każdy szanujący się silnik do gier ma system sktyptów. Ma go po to żeby dało się wygodnie tworzyć grę nie musząc odwoływać się do żadnych niskopoziomowych systemowych wartości oraz by łatwiej iterować nad pomysłami.
 
 Każdy skrypt ma funkcje takie jak:
-* update() - tutaj wpisujemy kod, który ma się wydarzyć w każdej klatce gry
-* start() - kod, który wykona się raz - na początku
-* init() - kod, który wykona się raz - na początku, ale przed funkcją start
-* free() - kod, który wykona się raz - na końcu programu, jeżeli obiekt jeszcze istnieje
-* on_destroy() - kod który wykona się raz - gdy obiekt klasy skryptu zostanie zniszczony de facto destruktor klasy
-* on_collision_enter(collision_info) - wykona się raz gdy skojarzony ze skryptem collider wejdzie w kolizję po raz pierwszy
-* on_collision_stay(collision_info) - wykonywany w każdej klatce, w której skojarzony ze skryptem collider koliduje z innym colliderem
-* on_collision_exit(collision_info) - wiadomo
+* `update()` - tutaj wpisujemy kod, który ma się wydarzyć w każdej klatce gry
+* `start()` - kod, który wykona się raz - na początku
+* `init()` - kod, który wykona się raz - na początku, ale przed funkcją start
+* `free()` - kod, który wykona się raz - na końcu programu, jeżeli obiekt jeszcze istnieje
+* `on_destroy()` - kod który wykona się raz - gdy obiekt klasy skryptu zostanie zniszczony de facto destruktor klasy
+* `on_collision_enter(collision_info)` - wykona się raz gdy skojarzony ze skryptem collider wejdzie w kolizję po raz pierwszy
+* `on_collision_stay(collision_info)` - wykonywany w każdej klatce, w której skojarzony ze skryptem collider koliduje z innym colliderem
+* `on_collision_exit(collision_info)` - wiadomo
 
 Skrypt nie musi implementować ich wszystkich.
 
