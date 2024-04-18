@@ -79,3 +79,5 @@ Skrypty są po to by tworzyć:
 Tworzysz jedną klasę - wzór i wiele instancji - jest wielu przeciwników na planszy, którzy są tego samego typu.
 
 * skrypty zarządzające grą - pauzowanie, przechodzenie do main menu, wybór poziomu, zapisywanie gry
+
+Skrypty zarządzające wymagają jednej i dokładnie jednej instancji
