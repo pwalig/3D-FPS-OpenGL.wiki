@@ -6,6 +6,8 @@
 
 [[Coding Rules]]
 
+[[Skrypty-Tutorial]]
+
 [[Useful resources]]
 
 # Game Structure
