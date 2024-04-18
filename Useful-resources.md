@@ -13,3 +13,5 @@ https://blender.stackexchange.com/questions/110780/script-to-output-vertex-coord
 https://stackoverflow.com/questions/29977351/expanding-vector-while-iterating-through-it
 
 https://github.com/wqking/eventpp/tree/master
+
+https://en.wikipedia.org/wiki/Coefficient_of_restitution
