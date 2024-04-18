@@ -8,7 +8,7 @@ module.h
 ```c++
 #include"event_subscription_list.h"
 namespace module {
-	extern engine::event_subscribtion_list events;
+	extern engine::event_subscribtion_list<> events;
 
 	// other module variables, functions
 }
@@ -17,7 +17,7 @@ namespace module {
 module.cpp
 ```c++
 #include"module.h"
-engine::event_subscribtion_list module::events;
+engine::event_subscribtion_list<> module::events;
 // other definitions
 ```
 
