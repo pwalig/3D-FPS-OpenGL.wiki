@@ -70,3 +70,12 @@ I (na razie w initOpenGLProgram) podajesz go do scripts_systemu:
 scripts_system::subscribe(&my_object) // funkcja wymaga wskaźnika na objekt
 ```
 (potem planuję by obiekty dodawały się same w konsturktorze).
+
+# Nie wiem co mam w tym napisać
+Skrypty są po to by tworzyć:
+* przeciwników
+* interaktywne elementy otoczenia
+
+Tworzysz jedną klasę - wzór i wiele instancji - jest wielu przeciwników na planszy, którzy są tego samego typu.
+
+* skrypty zarządzające grą - pauzowanie, przechodzenie do main menu, wybór poziomu, zapisywanie gry
