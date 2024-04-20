@@ -7,13 +7,14 @@ Każdy skrypt ma funkcje takie jak:
 * `init()` - kod, który wykona się raz - na początku, ale przed funkcją start
 * `free()` - kod, który wykona się raz - na końcu programu, jeżeli obiekt jeszcze istnieje
 * `on_destroy()` - kod który wykona się raz - gdy obiekt klasy skryptu zostanie zniszczony de facto destruktor klasy
+* `on_instantiate()` - kod który wykona się raz - gdy zostanie stworzony obiekt skryptu de facto konstruktor klasy
 * `on_collision_enter(collision_info)` - wykona się raz gdy skojarzony ze skryptem collider wejdzie w kolizję po raz pierwszy
 * `on_collision_stay(collision_info)` - wykonywany w każdej klatce, w której skojarzony ze skryptem collider koliduje z innym colliderem
-* `on_collision_exit(collision_info)` - wiadomo
+* `on_collision_exit()` - wiadomo
 
 Skrypt nie musi implementować ich wszystkich.
 
-W naszym silniku ostatnie 3 są na razie nie obsługiwane, a zamiast on_destroy() korzystasz z destruktora.
+Pierwsze 4 dziedziczysz ze scripts_system::script, zamiast on_instantiate() i on_destroy() korzystasz z konstruktora i destruktora, z ostatnich 3 skorzystasz tworząc pole typu physics::collider i subskrybując na jego listy.
 
 # Jak się z tego korzysta?
 Piszesz dowolną klasę w namespace game:
@@ -26,10 +27,12 @@ my_script.h
 namespace game {
 	class my_script : public scripts_system::script {
 	public:
-		virtual void init();
-		virtual void start();
-		virtual void update();
-		virtual void free();
+		my_script(); // konstruktor - on_instantiate()
+		void init() override;
+		void start() override;
+		void update() override;
+		void free() override;
+		~my_script();  // destruktor - on_destroy()
 
 		// other public members
 
@@ -41,6 +44,10 @@ namespace game {
 my_script.cpp
 ```c++
 #include "my_script.h"
+
+void game::my_script::my_script() {
+	// this code will execute once on creation of a my_script object
+}
 
 void game::my_script::init() {
 	// this code will execute once on program init
@@ -56,6 +63,10 @@ void game::my_script::update() {
 
 void game::my_script::free() {
 	// this code will execute once on program free
+}
+
+void game::my_script::my_script() {
+	// this code will execute once upon deletion of this object
 }
 
 // other members definitions
