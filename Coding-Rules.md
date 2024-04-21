@@ -6,4 +6,4 @@ In function arguments use `(const type& name)` where possible.
 
 Use `const` where possible.
 
-Use ++i instead of i++ where possible.
+Prefer `++i` over `i++`.
