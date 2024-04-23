@@ -1,9 +1,9 @@
 # Usage
 Meant for tracking values controlled by 4 keys. Eg. forward/backward/left/right movement.
 
-To Use construct double_axis object in game::your_script scope. To get axis value call double_axis::raw() or double_axis.normalized().
+To Use construct double_axis object in `game::your_script` scope. To get axis value call `double_axis::raw()` or `double_axis.normalized()`.
 
-double_axis::normalized() will make sure vector made from 2 axis states is normalized. double_axis::raw() will treat 2 axis independently.
+`double_axis::normalized()` will make sure vector made from 2 axis states is normalized. `double_axis::raw()` will treat 2 axis independently.
 
 ## Example
 following example shows how to use input_system::double_axis in a [script](https://github.com/pwalig/3D-FPS-OpenGL/wiki/scripts_system::script).
