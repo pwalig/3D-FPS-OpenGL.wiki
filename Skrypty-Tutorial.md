@@ -1,5 +1,5 @@
 # Po co to?
-Każdy szanujący się silnik do gier ma system sktyptów. Ma go po to żeby dało się wygodnie tworzyć grę nie musząc odwoływać się do żadnych niskopoziomowych systemowych wartości oraz by łatwiej iterować nad pomysłami.
+Każdy szanujący się silnik do gier ma system sktyptów. Ma go po to żeby dało się wygodnie tworzyć grę niezależnie od silnika, nie musząc odwoływać się do żadnych niskopoziomowych systemowych wartości oraz by łatwiej iterować nad pomysłami.
 
 Każdy skrypt ma funkcje takie jak:
 * `update()` - tutaj wpisujemy kod, który ma się wydarzyć w każdej klatce gry
