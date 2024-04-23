@@ -3,11 +3,9 @@ Full signature: `class` `scripts_system::script`
 namespace scripts_system {
 	class script {
 	public:
-		bool active = true;
-		virtual void init() {};
+		std::string name;
 		virtual void start() {};
 		virtual void update() {};
-		virtual void free() {};
 	};
 }
 ```
