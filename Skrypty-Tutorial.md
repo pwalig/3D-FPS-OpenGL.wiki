@@ -4,8 +4,6 @@ Każdy szanujący się silnik do gier ma system sktyptów. Ma go po to żeby da�
 Każdy skrypt ma funkcje takie jak:
 * `update()` - tutaj wpisujemy kod, który ma się wydarzyć w każdej klatce gry
 * `start()` - kod, który wykona się raz - na początku
-* `init()` - kod, który wykona się raz - na początku, ale przed funkcją start
-* `free()` - kod, który wykona się raz - na końcu programu, jeżeli obiekt jeszcze istnieje
 * `on_destroy()` - kod który wykona się raz - gdy obiekt klasy skryptu zostanie zniszczony de facto destruktor klasy
 * `on_instantiate()` - kod który wykona się raz - gdy zostanie stworzony obiekt skryptu de facto konstruktor klasy
 * `on_collision_enter(collision_info)` - wykona się raz gdy skojarzony ze skryptem collider wejdzie w kolizję po raz pierwszy
@@ -27,11 +25,9 @@ my_script.h
 namespace game {
 	class my_script : public scripts_system::script {
 	public:
-		my_script(); // konstruktor - on_instantiate()
-		void init() override;
+		my_script(); // konstruktor - on_instantiate(), może mieć argumenty wejściowe
 		void start() override;
 		void update() override;
-		void free() override;
 		~my_script();  // destruktor - on_destroy()
 
 		// other public members
@@ -49,10 +45,6 @@ void game::my_script::my_script() {
 	// this code will execute once on creation of a my_script object
 }
 
-void game::my_script::init() {
-	// this code will execute once on program init
-}
-
 void game::my_script::start() {
 	// this code will execute once just before game loop
 }
@@ -61,26 +53,32 @@ void game::my_script::update() {
 	// this code will execute once every program step
 }
 
-void game::my_script::free() {
-	// this code will execute once on program free
-}
-
-void game::my_script::my_script() {
+void game::my_script::~my_script() {
 	// this code will execute once upon deletion of this object
 }
 
 // other members definitions
 ```
 
-Gdzieś jeszcze nie mamy ustalone gdzie (na razie jako globalna zmienna w main_file.cpp) tworzysz instancję klasy (obiekt typu) `game::my_script`:
+W `void scene_loader::load_scene(const std::string& file_name)` wpisz obsługę tworzenia instancji skryptu:
 ```c++
-game::my_script my_object;
+if (entry["type"] == "my_script") { scripts_system::scripts.push_back(new game::my_script()); }
 ```
-I (na razie w initOpenGLProgram) podajesz go do scripts_systemu:
-```c++
-scripts_system::subscribe(&my_object) // funkcja wymaga wskaźnika na objekt
+I wpisz do example_scene.json do tablicy "scripts" instancję skryptu
+```json
+{
+  "scripts": [
+  // ...
+    {
+      "type": "my_script",
+      "name": "script1",
+      "args": {
+      }
+    },
+  // ...
+  ]
+}
 ```
-(potem planuję by obiekty dodawały się same w konsturktorze).
 
 # Nie wiem co mam w tym napisać
 Skrypty są po to by tworzyć:
