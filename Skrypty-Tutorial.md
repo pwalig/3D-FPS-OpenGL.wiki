@@ -60,7 +60,7 @@ void game::my_script::~my_script() {
 // other members definitions
 ```
 
-W `void scene_loader::load_scene(const std::string& file_name)` wpisz obsługę tworzenia instancji skryptu:
+W pliku scene_loader.cpp w `void scene_loader::load_scene(const std::string& file_name)` wpisz obsługę tworzenia instancji skryptu:
 ```c++
 if (entry["type"] == "my_script") { scripts_system::scripts.push_back(new game::my_script()); }
 ```
