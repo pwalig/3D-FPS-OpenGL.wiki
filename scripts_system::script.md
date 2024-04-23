@@ -19,7 +19,7 @@ Class is meant to be abstract. Should be overridden. Place your custom classes t
 
 * methods
   * `scripts_system::script::start()` - called once on scene load
-  * `scripts_system::script::update()` - called ever iteration of game loop
+  * `scripts_system::script::update()` - called every iteration of game loop
 
 All methods are called by `scripts_system::call_events()`, after object has been registered with: `scripts_system::subscribe(&object)` - preferred.
 
