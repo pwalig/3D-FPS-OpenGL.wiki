@@ -12,7 +12,7 @@ Każdy skrypt ma funkcje takie jak:
 
 Skrypt nie musi implementować ich wszystkich.
 
-Pierwsze 4 dziedziczysz ze scripts_system::script, zamiast on_instantiate() i on_destroy() korzystasz z konstruktora i destruktora, z ostatnich 3 skorzystasz tworząc pole typu physics::collider i subskrybując na jego listy.
+Pierwsze 2 dziedziczysz ze scripts_system::script, zamiast on_instantiate() i on_destroy() korzystasz z konstruktora i destruktora, z ostatnich 3 skorzystasz tworząc pole typu physics::collider i subskrybując na jego listy.
 
 # Jak się z tego korzysta?
 Piszesz dowolną klasę w namespace game:
