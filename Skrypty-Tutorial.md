@@ -90,3 +90,6 @@ Tworzysz jedną klasę - wzór i wiele instancji - jest wielu przeciwników na p
 * skrypty zarządzające grą - pauzowanie, przechodzenie do main menu, wybór poziomu, zapisywanie gry
 
 Skrypty zarządzające wymagają jednej i dokładnie jednej instancji
+
+# Jak korzystać w skryptach skorzystać z funkcjonalności silnika (input_system, fizyka, renderer itd.)
+Poniżej lista systemów, z których można skorzystać. Na stronie każdego z nich znajdują się instrukcje i przykłady wykorzystania.
