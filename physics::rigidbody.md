@@ -28,4 +28,4 @@ Called exactly once per frame in every frame by physics system.
 # Usage
 Just declare member of type `phyics::rigidbody` in your script. You can read and write to it's position, rotation, velocity, angular velocity, force and torque by accessing rigidbody members directly. Rigidbodies update automatically - no additional work needed.
 
-In order for rigidbody to collide with other rigidbodies you will need to add a [physics::collider] as well
+In order for rigidbody to collide with other rigidbodies you will need to add a [[physics::collider]] as well
