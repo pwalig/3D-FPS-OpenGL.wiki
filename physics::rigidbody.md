@@ -34,5 +34,15 @@ In order for rigidbody to collide with other rigidbodies you will need to add a 
 ```c++
 #include "rigidbody.h"
 namespace game {
-namespace
+class my_script {
+private:
 physics::rigidbody rb;
+public:
+void update() override;
+};
+}
+
+game::my_script::update() {
+
+}
+```
