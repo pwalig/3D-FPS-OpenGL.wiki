@@ -17,5 +17,5 @@ namespace game {
 		input_system::key_bind jump_key_bind = input_system::key_bind(std::bind(&game::player::jump, this), GLFW_KEY_SPACE, GLFW_PRESS);
 	};
 }
-
+```
 In above example any time space is pressed jump fuction will be called.
