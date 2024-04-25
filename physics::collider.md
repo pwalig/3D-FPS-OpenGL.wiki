@@ -25,7 +25,7 @@ namespace game {
 		void land(physics::collision_info ci);
 
 		physics::rigidbody rb;
-		physics::colliders::sphere col;
+		physics::colliders::sphere col = physics::colliders::sphere(&rb, 1.5f); // if you want to use collider just for triggering events - skip the rigidbody
 
 		float jump_force = 5.5f; // actually velocity [m/s]
 		bool ready_to_jump = false;
