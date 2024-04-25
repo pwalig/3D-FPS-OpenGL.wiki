@@ -33,16 +33,24 @@ In order for rigidbody to collide with other rigidbodies you will need to add a 
 # Example
 ```c++
 #include "rigidbody.h"
+#include "physics.h" // physics::gravity
+// (btw. physics.h includes rigidbody.h, so first line not necessary)
+
 namespace game {
 	class my_script {
 	private:
 		physics::rigidbody rb;
 	public:
+		void start() override;
 		void update() override;
 	};
 }
 
 game::my_script::update() {
+	rb.mass = 20.0f; // kg
+	rb.force = physics::gravity * rb.mass;
 
+game::my_script::update() {
+	printf("%f, %f, %f\n", rb.position.x, rb.position.y, rb.position.z);
 }
 ```
