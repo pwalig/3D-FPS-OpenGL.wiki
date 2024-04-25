@@ -18,7 +18,7 @@ Declare collider in a script scope.
 
 Construct it's object with right parameters.
 
-Subscribe to it's collision events lists or use it as a collider for rigidbody.
+Subscribe to it's collision events lists or use it as a collider for [rigidbody](https://github.com/pwalig/3D-FPS-OpenGL/wiki/physics%3A%3rigidbody).
 
 ## Example
 example below shows how to use collider in a script as an event trigger as well as a collider for a rigidbody
