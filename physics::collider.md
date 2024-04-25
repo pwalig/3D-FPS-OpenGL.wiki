@@ -18,14 +18,15 @@ Subscribe to it's collision events lists or use it as a collider for rigidbody.
 namespace game {
 	class player : public scripts_system::script {
 	public:
+		player();
 		// ...
 
 	private:
 		void jump();
 		void land(physics::collision_info ci);
 
-		physics::rigidbody rb;
-		physics::colliders::sphere col = physics::colliders::sphere(&rb, 1.5f); // if you want to use collider just for triggering events - skip the rigidbody
+		physics::rigidbody rb; // if you want to use collider just for triggering events - skip the rigidbody
+		physics::colliders::sphere col;
 
 		float jump_force = 5.5f; // actually velocity [m/s]
 		bool ready_to_jump = false;
@@ -34,12 +35,18 @@ namespace game {
 	};
 }
 
+game::player::player() : rb(), col(&rb, 1.5f) {
+
+	rb.force = physics::gravity * rb.mass;
+
+	// subscribe for collision event
+	col.on_collision_enter.subscribe(std::bind(&game::player::land, this, std::placeholders::_1));
+}
 
 void game::player::jump()
 {
 	if (ready_to_jump) {
 		ready_to_jump = false;
-		responsiveness = air_responsiveness;
 		rb.velocity.y += jump_force;
 	}
 }
@@ -47,8 +54,6 @@ void game::player::jump()
 void game::player::land(physics::collision_info ci) {
 	if (!ready_to_jump) {
 		ready_to_jump = true;
-		responsiveness = ground_responsiveness;
 	}
-	if (input_system::key_held[GLFW_KEY_SPACE]) jump();
  }
 ```
