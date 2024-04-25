@@ -35,7 +35,7 @@ namespace game {
 	};
 }
 
-game::player::player() : rb(), col(&rb, 1.5f) {
+game::player::player() : rb(), col(&rb, 1.5f) { // pass rigidbody to collider as constructor parameter
 
 	rb.force = physics::gravity * rb.mass;
 
@@ -51,7 +51,7 @@ void game::player::jump()
 	}
 }
 
-void game::player::land(physics::collision_info ci) {
+void game::player::land(physics::collision_info ci) { // this will be called when collider enters a collision with any other collider
 	if (!ready_to_jump) {
 		ready_to_jump = true;
 	}
