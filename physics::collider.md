@@ -1,6 +1,17 @@
 This class serves as a base class for:
 
+* [[physics::colliders::aabb]]
+* [[physics::colliders::sphere]]
+* [[physics::colliders::plane]]
+
 You should not use `physics::collider` but rather one of the above instead.
+
+# Functionality
+`physics::collider` has 3 subscription lists:
+
+* on_collision_enter
+* on_collision_stay
+* on_collision_exit
 
 # Usage
 Declare collider in a script scope.
@@ -10,6 +21,7 @@ Construct it's object with right parameters.
 Subscribe to it's collision events lists or use it as a collider for rigidbody.
 
 ## Example
+example below shows how to use collider in a script as an event trigger as well as a collider for a rigidbody
 ```c++
 #pragma once
 #include <physics.h>
