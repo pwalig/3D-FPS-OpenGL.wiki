@@ -7,7 +7,7 @@ This class serves as a base class for:
 You should not use `physics::collider` but rather one of the above instead.
 
 # Functionality
-`physics::collider` has 3 subscription lists:
+`physics::collider` has 3 [subscription lists](https://github.com/pwalig/3D-FPS-OpenGL/wiki/engine%3A%3Aevent_subscription_list):
 
 * on_collision_enter
 * on_collision_stay
