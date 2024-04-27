@@ -16,4 +16,4 @@ contains:
   * [[renderer::material]] (to do)
 
 # Usage
-To use renderer (for now) just `push_back` `models` onto [[renderer::all_models]].
+To use renderer (for now) just `push_back` and `pop_back` `models` onto / from [[renderer::all_models]].
