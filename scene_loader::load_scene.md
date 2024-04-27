@@ -1,4 +1,4 @@
-# kod
+# Code
 ```c++
 void scene_loader::load_scene(const std::string& file_name) {
     //un load previous scene
@@ -31,7 +31,7 @@ void scene_loader::load_scene(const std::string& file_name) {
 }
 ```
 
-# Opis
+# Description
 Function un_load currently loaded scene and loads a new one from file.
 
 Can be used in a script. Simply call: `scene_loader::load_scene("scene-name.json");` and that's it.
