@@ -14,3 +14,6 @@ contains:
   * [[renderer::model]]
   * [[renderer::mesh]] (to do)
   * [[renderer::material]] (to do)
+
+# Usage
+To use renderer (for now) just `push_back` `models` onto [[renderer::all_models]].
