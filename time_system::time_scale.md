@@ -12,9 +12,9 @@ If `time_system::time_scale` < 0.0f then undefined behaviour.
 
 | value | effect |
 | --- | --- |
+| >1.0f | sped up |
 | 1.0f | normal speed |
 | (0.0f ; 1.0f) | slow motion |
-| >1.0f | sped up |
 | 0.0f | paused |
 | <0.0f | undefined behaviour |
 
