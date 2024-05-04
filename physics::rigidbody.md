@@ -46,9 +46,10 @@ namespace game {
 	};
 }
 
-game::my_script::update() {
+game::my_script::start() {
 	rb.mass = 20.0f; // kg
 	rb.force = physics::gravity * rb.mass;
+}
 
 game::my_script::update() {
 	printf("%f, %f, %f\n", rb.position.x, rb.position.y, rb.position.z);
