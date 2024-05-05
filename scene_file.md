@@ -11,6 +11,12 @@ Json file containing scripts in a scene.
       "args": {
       }
     },
+    {
+      "type": "my_script",
+      "name": "script2",
+      "args": {
+      }
+    }
   ]
 }
 ```
