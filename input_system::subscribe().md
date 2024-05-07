@@ -1,0 +1,1 @@
+Subscribe directly to [[input_system::key_events]] instead. [[input_system::key_events]] is a 2D vector of type [[engine::event_subscription_list]] and has it's own [[engine::event_subscription_list::subscribe]] method.
