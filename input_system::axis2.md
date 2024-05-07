@@ -1,1 +1,1 @@
-Class is analogous to [[input_system::axis]]. Please refer to [[input_system::axis]].
+Class is analogous to [[input_system::axis]]. Please refer to [[input_system::axis]]. For tips on which one to choose refer to [[input_system::axis-choice]].
