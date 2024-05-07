@@ -46,6 +46,7 @@
   * [[input_system::axis2]]
   * [[input_system::double_axis2]]
   * [[input_system::triple_axis2]]
+  * [[input_system::axis-choice]]
 * [[renderer]]
   * [[renderer::camera]]
   * [[renderer::model]]
