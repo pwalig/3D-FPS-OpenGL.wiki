@@ -8,6 +8,7 @@ Handles input. Calls functions/ methods that subscribed to chosen input action (
   * [[input_system::key_held]]
 * functions
   * [[input_system::subscribe()]]
+  * [[input_system::axis_state()]]
 * classes
   * [[input_system::key_bind]]
   * [[input_system::axis]]
