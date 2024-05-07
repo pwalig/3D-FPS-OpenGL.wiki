@@ -1,1 +1,1 @@
-Class is analogous to [[input_system::triple_axis]]. Please refer to [[input_system::triple_axis]].
+Class is analogous to [[input_system::triple_axis]]. Please refer to [[input_system::triple_axis]]. For tips on which one to choose refer to [[input_system::axis-choice]].
