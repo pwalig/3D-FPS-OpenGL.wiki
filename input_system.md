@@ -6,8 +6,9 @@ Handles input. Calls functions/ methods that subscribed to chosen input action (
 # Contents
 * variables
   * [[input_system::key_held]]
+  * [[input_system::key_events]]
 * functions
-  * [[input_system::subscribe()]]
+  * [[input_system::subscribe()]] (deprecated)
   * [[input_system::axis_state()]]
 * classes
   * [[input_system::key_bind]]
