@@ -36,7 +36,9 @@
   * [[time_system::timer]]
 * [[input_system]]
   * [[input_system::key_held]]
+  * [[input_system::key_events]]
   * [[input_system::subscribe()]] (deprecated)
+  * [[input_system::axis_state()]]
   * [[input_system::key_bind]]
   * [[input_system::axis]]
   * [[input_system::double_axis]]
