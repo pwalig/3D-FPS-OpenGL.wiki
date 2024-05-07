@@ -13,6 +13,9 @@ Handles input. Calls functions/ methods that subscribed to chosen input action (
   * [[input_system::axis]]
   * [[input_system::double_axis]]
   * [[input_system::triple_axis]]
+  * input_system::axis2
+  * input_system::double_axis2
+  * input_system::triple_axis2 (axis2 classes are analogous to axis classes. They only differ in internal implementation)
 
 # Usage
 Subscribe to key press / release using: [[input_system::subscribe()]], or use one of the axis classes or [[input_system::key_bind]] class.
