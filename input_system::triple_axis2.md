@@ -1,0 +1,1 @@
+Class is analogous to [[input_system::triple_axis]]. Please refer to [[input_system::triple_axis]].
