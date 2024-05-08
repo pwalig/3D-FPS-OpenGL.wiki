@@ -25,7 +25,7 @@ https://www.gitkraken.com/learn/git/best-practices/git-branch-strategy
 
 ...
 
-`git push -u origin/branch-name`
+`git push -u origin branch-name`
 
 `git checkout main`
 
