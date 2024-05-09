@@ -18,7 +18,7 @@ namespace scripts_system {
 Class is meant to be abstract. Should be overridden. Place your custom classes that inherit from `scripts_system::script` in namespace `game`
 
 * methods
-  * `scripts_system::script::start()` - called once on scene load
+  * `scripts_system::script::start()` - called once just before first update
   * `scripts_system::script::update()` - called every iteration of game loop
 
 All methods are called by `scripts_system::call_events()`, after object has been registered with: `scripts_system::subscribe(&object)` - preferred.
