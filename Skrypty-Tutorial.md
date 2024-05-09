@@ -3,7 +3,7 @@ Każdy szanujący się silnik do gier ma system sktyptów. Ma go po to żeby da�
 
 Każdy skrypt ma funkcje takie jak:
 * `update()` - tutaj wpisujemy kod, który ma się wydarzyć w każdej klatce gry
-* `start()` - kod, który wykona się raz - na początku
+* `start()` - kod, który wykona się raz - tuż przed pierwszym update'em
 * `on_destroy()` - kod który wykona się raz - gdy obiekt klasy skryptu zostanie zniszczony de facto destruktor klasy
 * `on_instantiate()` - kod który wykona się raz - gdy zostanie stworzony obiekt skryptu de facto konstruktor klasy
 * `on_collision_enter(collision_info)` - wykona się raz gdy skojarzony ze skryptem collider wejdzie w kolizję po raz pierwszy
