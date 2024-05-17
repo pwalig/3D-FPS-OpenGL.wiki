@@ -23,6 +23,7 @@
 # Code Structure
 * [[engine]]
   * [[engine::event_subscription_list]]
+  * [[engine::object_subscription_list]]
 * [[scripts_system]]
   * [[scripts_system::script]]
   * [[scripts_system::instantiate()]]
@@ -65,3 +66,5 @@
 * [[game]]
   * [[game::player_script]]
   * [[game::fly_cam]]
+  * [[game::bullet]]
+  * [[game::physics_object]]
