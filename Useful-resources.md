@@ -17,3 +17,5 @@ https://github.com/wqking/eventpp/tree/master
 https://en.wikipedia.org/wiki/Coefficient_of_restitution
 
 https://stackoverflow.com/questions/41120443/c-destructor-is-not-called
+
+https://www.realtimerendering.com/intersections.html
