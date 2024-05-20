@@ -21,3 +21,5 @@ https://learnopengl.com/In-Practice/Text-Rendering
 https://stackoverflow.com/questions/41120443/c-destructor-is-not-called
 
 https://www.realtimerendering.com/intersections.html
+
+https://github.com/Nadrin/PBR/tree/master/data/shaders/glsl
