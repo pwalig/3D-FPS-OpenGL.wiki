@@ -15,9 +15,9 @@ Handles physics simulation.
   * [[physics::ray_cast_all()]]
 * structs
   * [[physics::collision_info]]
+  * [[physics::ray]]
   * [[physics::ray_intersection_info]]
 * classes
-  * [[physics::ray]]
   * [[physics::rigidbody]]
   * [[physics::collider]]
   * [[physics::colliders::sphere]]
