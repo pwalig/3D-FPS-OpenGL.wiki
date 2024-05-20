@@ -11,9 +11,13 @@ Handles physics simulation.
   * [[physics::collide()]] - collision response
   * [[physics::get_collision_info()]] - checks for collision and provides details about the collision
   * [[physics::check_collision()]] - checks for collision between to given colliders with [[physics::get_collision_info()]] and applies collision response to corresponding rigidbodies using [[physics::collide()]]
+  * [[physics::ray_cast()]]
+  * [[physics::ray_cast_all()]]
 * structs
   * [[physics::collision_info]]
+  * [[physics::ray_intersection_info]]
 * classes
+  * [[physics::ray]]
   * [[physics::rigidbody]]
   * [[physics::collider]]
   * [[physics::colliders::sphere]]
