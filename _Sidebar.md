@@ -67,6 +67,10 @@
     * [[physics::colliders::plane]]
     * [[physics::colliders::box]] (to do)
   * [[physics::rigidbody]]
+  * [[physics::ray]]
+  * [[physics::ray_intersection_info]]
+  * [[physics::ray_cast()]]
+  * [[physics::ray_cast_all()]]
 * [[ui_system]]
   * [[ui_system::ui_visual]]
     * [[ui_system::ui_image]]
