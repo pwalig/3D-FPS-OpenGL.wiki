@@ -64,15 +64,16 @@
     * [[physics::colliders::plane]]
   * [[physics::rigidbody]]
 * [[ui_system]]
-  * [[ui_visual]]
-    * [[ui_image]]
-    * [[ui_text]] (to do)
-  * [[ui_button]] (to do)
-  * [[ui_slider]] (to do)
+  * [[ui_system::ui_visual]]
+    * [[ui_system::ui_image]]
+    * [[ui_system::ui_text]] (to do)
+  * [[ui_system::ui_button]] (to do)
+  * [[ui_system::ui_slider]] (to do)
 * [[game]]
   * [[game::entity]]
   * [[game::enemy]]
   * [[game::player_script]]
+  * [[game::player_ui]]
   * [[game::fly_cam]]
   * [[game::projectile]]
   * [[game::physics_object]]
