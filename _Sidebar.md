@@ -29,6 +29,9 @@
   * [[scripts_system::instantiate()]]
   * [[scripts_system::destroy()]]
   * [[scripts_system::find_script()]]
+  * [[scripts_system::find_scripts()]]
+  * [[scripts_system::find_script_of_type()]]
+  * [[scripts_system::find_scripts_of_type()]]
 * [[scene_loader]]
   * [[scene_loader::load_scene()]]
   * [[scene_loader::un_load_scene()]]
@@ -52,7 +55,7 @@
   * [[input_system::triple_axis2]]
   * [[input_system::axis-choice]]
 * [[renderer]]
-  * [[renderer::camera]]
+  * [[renderer::camera]] (to do)
   * [[renderer::model]]
   * [[renderer::mesh]]
   * [[renderer::material]]
@@ -62,6 +65,7 @@
     * [[physics::colliders::aabb]]
     * [[physics::colliders::sphere]]
     * [[physics::colliders::plane]]
+    * [[physics::colliders::box]] (to do)
   * [[physics::rigidbody]]
 * [[ui_system]]
   * [[ui_system::ui_visual]]
