@@ -25,4 +25,4 @@ Handles physics simulation.
   * [[physics::colliders::plane]]
 
 # Layers system
-Every collider can be assigned to a layer (0 - 15, 16 layers in total). bool physics::collision_matrix[16][16] defines which layers can collide with each other.
+Every [[physics::collider]] can be assigned to a layer (0 - 15, 16 layers in total). `bool physics::collision_matrix[16][16]` defines which layers can collide with each other.
