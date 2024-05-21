@@ -10,3 +10,5 @@ ui_system::ui_visual
 subclasses:
 * [[ui_system::ui_image]]
 * [[ui_system::ui_text]]
+
+Don't use `ui_system::ui_visual` directly, rather use one of the subclasses.
