@@ -23,3 +23,5 @@ https://stackoverflow.com/questions/41120443/c-destructor-is-not-called
 https://www.realtimerendering.com/intersections.html
 
 https://github.com/Nadrin/PBR/tree/master/data/shaders/glsl
+
+https://math.stackexchange.com/questions/162863/how-to-get-a-part-of-a-quaternion-e-g-get-half-of-the-rotation-of-a-quaternion
