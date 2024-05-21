@@ -74,7 +74,7 @@
 * [[ui_system]]
   * [[ui_system::ui_visual]]
     * [[ui_system::ui_image]]
-    * [[ui_system::ui_text]] (to do)
+    * [[ui_system::ui_text]]
   * [[ui_system::ui_button]] (to do)
   * [[ui_system::ui_slider]] (to do)
 * [[game]]
