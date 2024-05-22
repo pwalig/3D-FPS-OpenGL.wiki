@@ -36,3 +36,11 @@ void game::my_script::update(){
 	// ...
 }
 ```
+
+# See also
+  * [[input_system::axis]]
+  * [[input_system::double_axis]]
+  * [[input_system::axis2]]
+  * [[input_system::double_axis2]]
+  * [[input_system::triple_axis2]]
+  * [[input_system::axis-choice]]
