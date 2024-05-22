@@ -95,7 +95,6 @@ Skrypty zarządzające wymagają jednej i dokładnie jednej instancji
 Poniżej lista systemów, z których można skorzystać. Na stronie każdego z nich znajdują się instrukcje i przykłady wykorzystania.
   * [[scene_loader::load_scene()]]
   * [[scene_loader::un_load_scene()]]
-  * [[scene_loader::keep_on_un_load]]
   * [[time_system::delta_time]]
   * [[time_system::time_scale]]
   * [[time_system::timer]]
