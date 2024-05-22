@@ -35,3 +35,5 @@ void scene_loader::load_scene(const std::string& file_name) {
 Function un_load currently loaded scene and loads a new one from file.
 
 Can be used in a script. Simply call: `scene_loader::load_scene("scene-name.json");` and that's it.
+
+`file_name` is a path to a file and it must point to a [[scene_file]].
