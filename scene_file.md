@@ -1,5 +1,5 @@
 # Description
-Json file containing scripts in a scene. And scene loader directives. If "type" == "load_scene" then scene pointed by "scene" argument will be loaded too.
+Json file containing scripts in a scene. And scene loader directives. If `"type"` == `"load_scene"` then scene pointed by `"scene"` argument will be loaded too.
 
 # Example
 ```json
