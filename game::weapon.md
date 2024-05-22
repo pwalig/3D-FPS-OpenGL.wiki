@@ -4,3 +4,7 @@ Base class for weapons. It is NOT a [[scripts_system::script]]. Does not update,
 ```c++
 #include "weapon.h"
 ```
+
+# Contents
+
+`game::weapon::shoot` - method defining shooting logic of a weapon
