@@ -36,4 +36,4 @@ Function un_load currently loaded scene and loads a new one from file.
 
 Can be used in a script. Simply call: `scene_loader::load_scene("scene-name.json");` and that's it.
 
-`file_name` is a path to a file and it must point to a [[scene_file]].
+`file_name` is a path to a file. The rules of how file should look are presented on [[scene_file]] page.
