@@ -85,3 +85,4 @@
   * [[game::fly_cam]]
   * [[game::projectile]]
   * [[game::physics_object]]
+  * [[game::weapon]]
