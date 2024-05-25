@@ -85,3 +85,4 @@
   * [[game::projectile]]
   * [[game::physics_object]]
   * [[game::weapon]]
+  * [[game::terminal]]
