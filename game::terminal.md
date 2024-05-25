@@ -1,3 +1,6 @@
+# Description
+In game terminal for cheats, tests and easier debugging.
+
 # Usage
 ### Key map
 - `delete` - toggle terminal on and off
@@ -13,3 +16,6 @@
 - `reset` - moves player to coordinates: <0, 3, 0>
 - `clear` - clears terminal console
 - `heal` `<name of an entity>` - heals an [[game::entity]] of name: `<name of an entity>` to it's full hp
+
+# Custom commands
+Modify `game::terminal::commands` located in: `terminal.cpp`. Don't forget to update this page with command documentation.
