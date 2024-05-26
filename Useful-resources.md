@@ -27,3 +27,5 @@ https://www.realtimerendering.com/intersections.html
 https://github.com/Nadrin/PBR/tree/master/data/shaders/glsl
 
 https://math.stackexchange.com/questions/162863/how-to-get-a-part-of-a-quaternion-e-g-get-half-of-the-rotation-of-a-quaternion
+
+GJK [Gilbert-Johnson-Keerthi distance algorithm](https://en.wikipedia.org/wiki/Gilbert-Johnson-Keerthi_distance_algorithm)
