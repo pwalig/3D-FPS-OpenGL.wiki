@@ -33,3 +33,5 @@ GJK [Gilbert-Johnson-Keerthi distance algorithm](https://en.wikipedia.org/wiki/G
 https://stackoverflow.com/questions/3849052/is-there-an-easy-way-to-get-shadows-in-opengl
 
 https://learnopengl.com/PBR/Theory
+
+https://learnopengl.com/PBR/Lighting
