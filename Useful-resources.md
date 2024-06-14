@@ -35,3 +35,5 @@ https://stackoverflow.com/questions/3849052/is-there-an-easy-way-to-get-shadows-
 https://learnopengl.com/PBR/Theory
 
 https://learnopengl.com/PBR/Lighting
+
+https://logins.github.io/programming/2020/12/31/RenderThreadJobification.html
