@@ -3,7 +3,8 @@ In game terminal for cheats, tests and easier debugging.
 
 # Usage
 ### Key map
-- `delete` - toggle terminal on and off
+- `f3` - toggle debug mode on and off
+- `/` in debug mode to toggle terminal on and off
 - when terminal is on you can type a command
 - `enter` - run command
 - `backspace` - works as usual backspace
@@ -18,4 +19,4 @@ In game terminal for cheats, tests and easier debugging.
 - `heal` `<name of an entity>` - heals an [[game::entity]] of name: `<name of an entity>` to it's full hp
 
 # Custom commands
-Modify `game::terminal::commands` located in: `terminal.cpp`. Don't forget to update this page with command documentation.
+Modify `game::debugger::commands` located in: `debugger.cpp`. Don't forget to update this page with command documentation.
