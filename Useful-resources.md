@@ -18,6 +18,8 @@ https://en.wikipedia.org/wiki/Coefficient_of_restitution
 
 glfwSwapInterval(0); // disables VSync
 
+glfwSwapInterval(1); // enables VSync
+
 https://learnopengl.com/In-Practice/Text-Rendering
 
 https://stackoverflow.com/questions/41120443/c-destructor-is-not-called
