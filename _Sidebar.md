@@ -54,17 +54,16 @@
   * [[input_system::triple_axis2]]
   * [[input_system::axis-choice]]
 * [[renderer]]
-  * [[renderer::camera]] (to do)
+  * [[renderer::camera]]
   * [[renderer::model]]
   * [[renderer::mesh]]
-  * [[renderer::material]]
 * [[physics]]
   * [[physics::collider]]
   * [[physics::colliders]]
     * [[physics::colliders::aabb]]
     * [[physics::colliders::sphere]]
     * [[physics::colliders::plane]]
-    * [[physics::colliders::box]] (to do)
+    * [[physics::colliders::box]]
   * [[physics::rigidbody]]
   * [[physics::ray]]
   * [[physics::ray_intersection_info]]
@@ -74,8 +73,8 @@
   * [[ui_system::ui_visual]]
     * [[ui_system::ui_image]]
     * [[ui_system::ui_text]]
-  * [[ui_system::ui_button]] (to do)
-  * [[ui_system::ui_slider]] (to do)
+  * [[ui_system::ui_button]]
+  * [[ui_system::ui_slider]]
 * [[game]]
   * [[game::entity]]
   * [[game::enemy]]
