@@ -1,10 +1,21 @@
 # Controls
-WASD - movement
 
-Mouse movement - look around
+* WASD - movement
+* Shift - dash
+* Mouse movement - look around
+* space - jump
+* LMB - shoot
+* RMB - zoom in (scope)
+* scroll - juggle cubes (switch weapon)
+* E - heal
+* F - special power
+* escape - pause / un-pause the game
+* f1 - toggle full-screen mode on and off
 
-space - jump
+# Cubes
 
-LMB - shoot
-
-R - reload
+Highlighted cube in your left hand dictates which special power you have:
+* blue - increased jump for a brief period
+* yellow - increased speed for a brief period
+* pink - dash
+* red - shoot a projectile
