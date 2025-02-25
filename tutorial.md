@@ -19,3 +19,8 @@ Highlighted cube in your left hand dictates which special power you have:
 * yellow - increased speed for a brief period
 * pink - dash
 * red - shoot a projectile
+
+# Tips
+
+* first focus on collecting cubes instead of defeating enemies (collecting xp), because enemies spawn faster the more of them you destroy
+* always have at least one blue cube equipped in order not to get stuck
